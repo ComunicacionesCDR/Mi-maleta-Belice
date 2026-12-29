@@ -2,7 +2,7 @@
  * LISTADO OFICIAL – "Cosas que debo llevar en MI MALETA"
  * Viaje Misionero Belice 2027 · Castillo del Rey Honduras
  *
- * Fuente: infografía oficial (public/infografia-mi-maleta.jpg).
+ * Fuente: infografía oficial (public/infografia-mi-maleta.jpg) y calendario Parabólica Belice.
  * Los IDs son permanentes: si cambias un texto, NO cambies su id,
  * así no se pierde el progreso guardado de los participantes.
  */
@@ -23,6 +23,36 @@ export const CATEGORIES: Category[] = [
       { id: 'ropa-faldas', label: 'Mujeres deben llevar faldas' },
       { id: 'ropa-pantalones', label: 'Pantalones (no pegados)' },
       { id: 'ropa-bellas-artes', label: 'Vestimenta para Bellas Artes' },
+      { id: 'ropa-comoda', label: 'Ropa cómoda (para el día libre)' },
+    ],
+  },
+  {
+    id: 'parabolica',
+    title: 'Camisas Parabólica',
+    icon: 'calendar',
+    tone: 'sky',
+    subtitle: 'Marca cada camisa cuando la guardes. Abajo ves qué camisa se usa cada día.',
+    items: [
+      { id: 'par-codigo-mm', label: 'Camisa "Código MM"', note: 'Jueves 14 y sábado 23', image: 'camisas/codigo-mm.jpg' },
+      { id: 'par-con-pasion', label: 'Camisa "Con Pasión"', note: 'Viernes 15 y miércoles 20', image: 'camisas/con-pasion.jpg' },
+      { id: 'par-belice', label: 'Camisa Belice', note: 'Sábado 16 y jueves 21', image: 'camisas/belice.jpg' },
+      { id: 'par-amarilla', label: 'Camisa con logo circular', note: 'Domingo 17', image: 'camisas/amarilla.jpg' },
+      { id: 'par-go-morada', label: 'Camisa "Jesús les dijo GO"', note: 'Lunes 18 y viernes 22', image: 'camisas/jesus-go-morada.jpg' },
+      { id: 'par-go-verde', label: 'Camisa "Jesús les dijo GO · S.O.S."', note: 'Martes 19', image: 'camisas/jesus-go-verde.jpg' },
+    ],
+    // Los días de la semana corresponden al calendario real de enero de 2027 (el 13 es miércoles).
+    schedule: [
+      { day: 'Miércoles', date: 13, text: 'Llegada a campa' },
+      { day: 'Jueves', date: 14, itemId: 'par-codigo-mm' },
+      { day: 'Viernes', date: 15, itemId: 'par-con-pasion' },
+      { day: 'Sábado', date: 16, itemId: 'par-belice' },
+      { day: 'Domingo', date: 17, itemId: 'par-amarilla' },
+      { day: 'Lunes', date: 18, itemId: 'par-go-morada' },
+      { day: 'Martes', date: 19, itemId: 'par-go-verde' },
+      { day: 'Miércoles', date: 20, itemId: 'par-con-pasion' },
+      { day: 'Jueves', date: 21, itemId: 'par-belice' },
+      { day: 'Viernes', date: 22, itemId: 'par-go-morada' },
+      { day: 'Sábado', date: 23, itemId: 'par-codigo-mm' },
     ],
   },
   {
@@ -39,6 +69,7 @@ export const CATEGORIES: Category[] = [
       { id: 'hig-repelente', label: 'Repelente para mosquitos' },
       { id: 'hig-toalla', label: 'Toalla' },
       { id: 'hig-sandalias', label: 'Sandalias de baño' },
+      { id: 'hig-papel', label: 'Papel higiénico' },
     ],
   },
   {

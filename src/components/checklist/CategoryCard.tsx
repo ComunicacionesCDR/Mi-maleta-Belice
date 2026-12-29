@@ -3,6 +3,7 @@ import { ChevronDown, CircleCheck, PartyPopper } from 'lucide-react'
 import type { Category } from '../../types'
 import { cn } from '../../lib/utils'
 import { CategoryIcon } from './CategoryIcon'
+import { ShirtSchedule } from './ShirtSchedule'
 import { ChecklistItemRow } from './ChecklistItemRow'
 
 export type ItemFilter = 'todos' | 'pendientes' | 'listos'
@@ -100,6 +101,7 @@ export function CategoryCard({ category, completed, filter, onToggle, index }: P
               <PartyPopper className="size-5 text-white" /> ¡Todo listo en esta categoría!
             </div>
           )}
+          {category.schedule && filter === 'todos' && <ShirtSchedule schedule={category.schedule} completed={completed} />}
         </div>
       )}
     </section>

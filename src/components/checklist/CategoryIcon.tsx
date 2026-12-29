@@ -1,7 +1,7 @@
-import { Drama, FileText, ShieldAlert, Shirt, ShowerHead } from 'lucide-react'
+import { CalendarDays, Drama, FileText, ShieldAlert, Shirt, ShowerHead } from 'lucide-react'
 import type { CategoryIcon as IconName } from '../../types'
 
-const MAP = { shirt: Shirt, shower: ShowerHead, papers: FileText, alert: ShieldAlert, drama: Drama }
+const MAP = { shirt: Shirt, calendar: CalendarDays, shower: ShowerHead, papers: FileText, alert: ShieldAlert, drama: Drama }
 
 export function CategoryIcon({ name, className }: { name: IconName; className?: string }) {
   const Icon = MAP[name]
