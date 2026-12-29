@@ -52,7 +52,7 @@ export const CATEGORIES: Category[] = [
       { day: 'Miércoles', date: 20, itemId: 'par-con-pasion' },
       { day: 'Jueves', date: 21, itemId: 'par-belice' },
       { day: 'Viernes', date: 22, itemId: 'par-go-morada' },
-      { day: 'Sábado', date: 23, itemId: 'par-codigo-mm' },
+      { day: 'Sábado', date: 23, itemId: 'par-codigo-mm', text: 'Regreso a casa' },
     ],
   },
   {

@@ -16,7 +16,7 @@ export interface ScheduleDay {
   date: number
   /** Camisa que se usa ese día */
   itemId?: string
-  /** Texto para días sin camisa */
+  /** Texto del día (llegada / regreso); si hay camisa, se muestra debajo de ella */
   text?: string
 }
 

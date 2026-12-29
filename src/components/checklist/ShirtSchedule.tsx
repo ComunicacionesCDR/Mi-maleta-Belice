@@ -43,6 +43,7 @@ export function ShirtSchedule({ schedule, completed }: { schedule: ScheduleDay[]
               )}
               <p className="min-h-10 px-2 py-1.5 text-[10px] font-bold uppercase leading-tight text-navy/80">
                 {item ? item.label.replace(/^Camisa /, '') : ' '}
+                {item && d.text && <span className="mt-1 block font-extrabold text-flag">{d.text}</span>}
               </p>
             </li>
           )
