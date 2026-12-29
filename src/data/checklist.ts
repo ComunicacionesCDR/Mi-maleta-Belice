@@ -134,9 +134,9 @@ export const EVENT = {
   verse: '',
   /**
    * Salida (hora de Honduras, UTC-06:00), en formato 24 h.
-   * 12:00 a. m. del 13 = medianoche entre el martes 12 y el miércoles 13.
+   * 12:00 a. m. del 14 = medianoche del miércoles 13, amaneciendo jueves 14.
    */
-  startsAt: '2027-01-13T00:00:00-06:00',
-  startsLabel: 'Miércoles 13 de enero, 12:00 a. m.',
-  startsHint: 'Es la medianoche del martes 12',
+  startsAt: '2027-01-14T00:00:00-06:00',
+  startsLabel: 'Miércoles 13 de enero, a medianoche',
+  startsHint: '12:00 a. m., amaneciendo jueves 14',
 }
